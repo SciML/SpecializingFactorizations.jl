@@ -10,7 +10,7 @@ libblastrampoline_jll = "8e850b90-86db-534c-a0d3-1478176c7d93"
 
 [compat]
 LinearAlgebra = "1.10"
-PrecompileTools = "1.3"
+PrecompileTools = "1.2"
 libblastrampoline_jll = "5"
 Random = "1"
 SafeTestsets = "0.1"
