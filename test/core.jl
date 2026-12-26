@@ -4,8 +4,6 @@ using Random
 using StableRNGs
 using Test
 
-const SLU = SpecializingFactorizations
-
 # Build representative matrices for each form (square, well-conditioned).
 function make(form::MatrixForm, ::Type{T}, n::Int) where {T}
     R = real(T)
