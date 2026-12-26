@@ -587,13 +587,6 @@ end
 
 @inline _resize!(v::Vector, k::Int) = (length(v) == k || resize!(v, k); v)
 
-@inline function _identity_pivots!(p::Vector{Int})
-    @inbounds for k in eachindex(p)
-        p[k] = k
-    end
-    return p
-end
-
 # Index of the first zero diagonal entry (a zero pivot ⇒ singular), else 0.
 @inline function _first_zero(d::AbstractVector, n::Int)
     @inbounds for k in 1:n
